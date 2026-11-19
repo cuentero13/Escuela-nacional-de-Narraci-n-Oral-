@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Escuela Nacional de Narración Oral Escénica — Fundación Festival Puro Cuento</title>
+  <meta name="description" content="Escuela Nacional de Narración Oral Escénica, de la Fundación Festival Puro Cuento (Costa Rica). Taller de narración oral escénica desde el miércoles 13 de enero de 2027. ¡Dejá que te echen el cuento!">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600;1,9..144,700&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/svg+xml" href="assets/logo-escuela.svg">
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="wrap">
+      <span class="topbar__motto">«¡Dejá que te echen el cuento!»</span>
+      <span><a href="mailto:info@festivalpurocuento.com">info@festivalpurocuento.com</a> · <a href="tel:+50687252809">+506 8725 2809</a></span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="index.html" aria-label="Escuela Nacional de Narración Oral Escénica — Inicio">
+        <span class="brand__mark" aria-hidden="true"><img src="assets/logo-escuela.svg" alt="" width="46" height="46"></span>
+        <span class="brand__text">
+          <span class="brand__name">Escuela Nacional de Narración Oral Escénica</span>
+          <span class="brand__sub">Fundación Festival Puro Cuento</span>
+        </span>
+      </a>
+      <a class="festival-badge" href="https://festivalpurocuento.com" target="_blank" rel="noopener" aria-label="Festival Puro Cuento: un proyecto de la Fundación Festival Puro Cuento (se abre en una ventana nueva)">
+        <span class="festival-logo-img festival-badge__img" aria-hidden="true"></span>
+        <span class="festival-badge__text">Un proyecto de la<br>Fundación Festival Puro Cuento</span>
+      </a>
+      <button class="sound-toggle" type="button" id="sound-toggle" aria-pressed="true" aria-label="Activar o desactivar los sonidos de la interfaz">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5L6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>
+        <span id="sound-label">Sonido: activado</span>
+      </button>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="main-nav">
+        <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <span data-nav-label>Menú</span>
+      </button>
+      <nav class="main-nav" id="main-nav" data-main-nav aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="escuela.html">La Escuela</a></li>
+          <li><a href="taller.html">Taller 13 de enero</a></li>
+          <li><a href="solo-cuentos.html">Solo Cuentos</a></li>
+          <li><a href="aprender.html">Aprender</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+          <li><a href="certificacion.html">Certificación</a></li>
+          <li><a href="mi-perfil.html">Mi Perfil</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap hero__inner">
+        <img class="hero__logo" src="assets/logo-escuela.svg" alt="" width="120" height="120">
+        <p class="kicker">Fundación Festival Puro Cuento · Costa Rica</p>
+        <h1>Nace la <em>Escuela Nacional</em> de Narración Oral Escénica</h1>
+        <p class="hero__motto">«¡Dejá que te echen el cuento!»</p>
+        <p class="lede">La Escuela recoge más de 10 años de talleres de formación del Festival Puro Cuento —más de 200 alumnos graduados de manera virtual y más de 1000 de forma presencial— y los convierte en un programa regular de formación en narración oral, escritura creativa y expresión verbal.</p>
+        <div class="hero__cta">
+          <a class="btn btn--primary" href="taller.html">Taller del 13 de enero
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn--light" href="mi-perfil.html">Crear mi perfil</a>
+          <a class="btn btn--ghost-light" href="recursos.html">Ver los recursos</a>
+        </div>
+        <p style="margin-top:1.2rem"><a href="escuela.html" style="color:var(--amber-soft)">Conocer la Escuela →</a></p>
+        <div class="hero__meta">
+          <span><strong>Primera cohorte:</strong> miércoles 13 de enero de 2027</span>
+          <span><strong>Cupo:</strong> 10 personas</span>
+          <span><strong>Costo:</strong> ₡60.000</span>
+        </div>
+      </div>
+      <svg class="hero__waves" viewBox="0 0 1200 90" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,50 C200,90 350,10 600,45 C850,80 1000,20 1200,55 L1200,90 L0,90 Z" fill="currentColor" opacity="0.35"/>
+        <path d="M0,65 C250,95 450,35 700,60 C950,85 1050,45 1200,70 L1200,90 L0,90 Z" fill="currentColor"/>
+      </svg>
+    </section>
+
+    <!-- ANUNCIOS -->
+    <section class="section">
+      <div class="wrap">
+        <p class="kicker">Lanzamiento</p>
+        <h2>Tres noticias para contar</h2>
+        <div class="cards cards--3">
+          <article class="card card--feature">
+            <span class="tag tag--launch">Lanzamiento</span>
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10.5 4.9 8.6 4 6.5 4c-1.2 0-2.3.2-3 .5V18c.7-.3 1.8-.5 3-.5 2.1 0 4 .9 5.5 2.5 1.5-1.6 3.4-2.5 5.5-2.5 1.2 0 2.3.2 3 .5V4.5c-.7-.3-1.8-.5-3-.5-2.1 0-4 .9-5.5 2.5z"/><path d="M12 6.5V20"/></svg>
+            </span>
+            <h3>La Escuela abre sus puertas</h3>
+            <p>La primera escuela de narración oral escénica de Costa Rica, con programa regular por niveles y vínculo con la UCR en gestión.</p>
+            <a class="card__link" href="escuela.html">Conocer la Escuela
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+          <article class="card">
+            <span class="tag tag--launch">Nuevo grupo</span>
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>
+            </span>
+            <h3>Solo Cuentos</h3>
+            <p>Un nuevo grupo que se anuncia con este lanzamiento. Integrantes, repertorio y fechas: próximamente.</p>
+            <a class="card__link" href="solo-cuentos.html">Saber más
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+          <article class="card">
+            <span class="tag">Primera cohorte</span>
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>
+            </span>
+            <h3>Taller de narración oral escénica</h3>
+            <p>Inicia el miércoles 13 de enero de 2027. 10 sesiones, los miércoles a las 19:00 (hora de Costa Rica). ₡60.000 · Cupo: 10 personas.</p>
+            <a class="card__link" href="taller.html">Ver el taller e inscribirse
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUÉ ES LA ESCUELA + MISIONES -->
+    <section class="section section--paper">
+      <div class="wrap">
+        <div class="split">
+          <div>
+            <p class="kicker">Qué es la Escuela</p>
+            <h2>Un lugar para aprender a contar</h2>
+            <p>La Escuela Nacional de Narración Oral Escénica es el espacio de formación de la Fundación Festival Puro Cuento. Nace de la trayectoria de un festival que desde 2002 lleva cuentos a parques, escuelas, bibliotecas y escenarios de Costa Rica y del mundo.</p>
+            <p>Su programa de formación consta de 10 sesiones, una por semana: desde la introducción a la narración oral hasta la presentación final, pasando por el descubrimiento de los antagonistas, la creación de tramas cautivadoras y la importancia de la voz en escena.</p>
+            <p><a href="escuela.html">Conocer la historia y la visión de la Escuela →</a></p>
+          </div>
+          <div>
+            <div class="card">
+              <span class="tag">Misión pedagógica</span>
+              <figure class="quote" style="margin-top:.6rem">
+                <blockquote>«Promover la narración y el uso de historias para la enseñanza de valores.»</blockquote>
+              </figure>
+              <p style="margin-top:.8rem">Esa es la misión pedagógica de la Escuela: contar para enseñar, y enseñar a contar.</p>
+            </div>
+            <div class="card" style="margin-top:1.25rem">
+              <span class="tag">Misión de la Fundación</span>
+              <figure class="quote" style="margin-top:.6rem">
+                <blockquote>«Impulsar el derecho fundamental que tienen todas las personas a la cultura, el arte y a las raíces humanas, favoreciendo la tolerancia, el diálogo y el respeto por todas las civilizaciones del mundo.»</blockquote>
+              </figure>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CÓMO SE APRENDE AQUÍ -->
+    <section class="section">
+      <div class="wrap">
+        <p class="kicker">El modelo de la Escuela</p>
+        <h2>Cómo se aprende aquí</h2>
+        <p class="lede">La Escuela trabaja con cuatro formatos, para que cada persona aprenda a su ritmo y desde donde esté.</p>
+        <div class="cards">
+          <article class="card">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9.5" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M15.5 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </span>
+            <h3>Talleres presenciales</h3>
+            <p>Encuentros en vivo, cara a cara, para practicar la narración en escena con otras personas.</p>
+          </article>
+          <article class="card">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+            </span>
+            <h3>Talleres virtuales</h3>
+            <p>Formación a distancia, en la línea de los más de 200 alumnos graduados de manera virtual.</p>
+          </article>
+          <article class="card">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </span>
+            <h3>Clases sincrónicas</h3>
+            <p>Sesiones en vivo, en un horario acordado, con interacción directa entre quienes aprenden.</p>
+          </article>
+          <article class="card">
+            <span class="card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.5C10.5 4.9 8.6 4 6.5 4c-1.2 0-2.3.2-3 .5V18c.7-.3 1.8-.5 3-.5 2.1 0 4 .9 5.5 2.5 1.5-1.6 3.4-2.5 5.5-2.5 1.2 0 2.3.2 3 .5V4.5c-.7-.3-1.8-.5-3-.5-2.1 0-4 .9-5.5 2.5z"/><path d="M12 6.5V20"/></svg>
+            </span>
+            <h3>Clases asincrónicas</h3>
+            <p>Materiales y actividades para estudiar a tu propio ritmo, cuando te convenga.</p>
+          </article>
+        </div>
+        <p style="margin-top:1.2rem">Los horarios, las plataformas y los costos de cada formato se anuncian con cada convocatoria. <a href="contacto.html">Escríbenos</a> si quieres saber cuál formato te conviene.</p>
+      </div>
+    </section>
+
+    <!-- PALABRAS DE MIKE -->
+    <section class="section section--deep">
+      <div class="wrap wrap--narrow">
+        <p class="kicker">Palabras de Mike</p>
+        <figure class="quote">
+          <blockquote>«Hemos dado muchos talleres de formación como narradores, graduado cientos de estudiantes virtual y físicamente. Hemos ganado becas y cobrado para sostener la continuidad.»</blockquote>
+          <figcaption>— Víctor Michael Navarro Hernández, presidente de la Fundación Festival Puro Cuento</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CIFRAS 2026 -->
+    <section class="section">
+      <div class="wrap">
+        <p class="kicker">El Festival en cifras</p>
+        <h2>Una trayectoria que se cuenta en números</h2>
+        <p class="lede">Cifras oficiales del Festival Puro Cuento 2026, la edición más reciente.</p>
+        <div class="stats">
+          <div class="stat">
+            <div class="stat__number">10.350</div>
+            <div class="stat__label">asistentes presenciales en 2026</div>
+          </div>
+          <div class="stat">
+            <div class="stat__number">7.190</div>
+            <div class="stat__label">participantes en escuelas en 2026</div>
+          </div>
+          <div class="stat">
+            <div class="stat__number">+200.000</div>
+            <div class="stat__label">en Instagram en 2026</div>
+          </div>
+          <div class="stat">
+            <div class="stat__number">+250.000</div>
+            <div class="stat__label">en Facebook en 2026</div>
+          </div>
+        </div>
+        <p class="stats-note">18 ediciones realizadas (2002–2026). La XIX edición, «Historias que nos habitan», será del 13 al 21 de marzo de 2027 en San José y Heredia.</p>
+        <div class="btn-row">
+          <a class="btn btn--outline" href="https://festivalpurocuento.com" target="_blank" rel="noopener">Visitar festivalpurocuento.com
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14L21 3"/></svg>
+          </a>
+          <a class="btn btn--outline" href="https://cuentero13.github.io/Memorias-de-historias-que-son-puro-cuento/" target="_blank" rel="noopener">Dossier «Memorias de historias que son puro cuento»
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><path d="M15 3h6v6M10 14L21 3"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA FINAL -->
+    <section class="section" style="padding-top:0">
+      <div class="wrap">
+        <div class="cta-band">
+          <h2>La primera cohorte empieza el 13 de enero de 2027</h2>
+          <p>10 sesiones · 8 virtuales + 2 presenciales · Graduación en vivo en el Festival Puro Cuento 2027 · Cupo: 10 personas.</p>
+          <div class="btn-row">
+            <a class="btn btn--light" href="taller.html">Ver todos los detalles del taller</a>
+            <a class="btn btn--whatsapp" href="https://wa.me/50688697028?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20taller%20de%20narraci%C3%B3n%20oral%20esc%C3%A9nica%20que%20inicia%20el%2013%20de%20enero%20de%202027." target="_blank" rel="noopener">Reservar por WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div>
+          <p class="footer__brand"><img class="footer__mark" src="assets/logo-escuela.svg" alt="" width="34" height="34"> Escuela Nacional de Narración Oral Escénica</p>
+          <p class="footer__motto">«¡Dejá que te echen el cuento!»</p>
+          <a class="footer__festival" href="https://festivalpurocuento.com" target="_blank" rel="noopener" aria-label="Festival Puro Cuento (se abre en una ventana nueva)"><span class="festival-logo-img footer__festival-img" role="img" aria-label="Logo del Festival Puro Cuento"></span></a>
+          <p>De la Fundación Festival Puro Cuento, Costa Rica.</p>
+          <p class="footer__legal">Cédula jurídica 3-006-829758<br>
+          Condominio La Floresta, La Unión, Cartago, Costa Rica</p>
+        </div>
+        <div>
+          <h3>Contacto</h3>
+          <ul>
+            <li><a href="mailto:info@festivalpurocuento.com">info@festivalpurocuento.com</a></li>
+            <li><a href="tel:+50687252809">+506 8725 2809</a> (Fundación)</li>
+            <li><a href="https://wa.me/50688697028" target="_blank" rel="noopener">WhatsApp +506 8869 7028</a> (Fernando Franco)</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Enlaces</h3>
+          <ul>
+            <li><a href="https://festivalpurocuento.com" target="_blank" rel="noopener">Festival Puro Cuento</a></li>
+            <li><a href="https://cuentero13.github.io/Memorias-de-historias-que-son-puro-cuento/" target="_blank" rel="noopener">Dossier «Memorias de historias que son puro cuento»</a></li>
+            <li><a href="taller.html">Taller del 13 de enero de 2027</a></li>
+            <li><a href="recursos.html">Recursos</a></li>
+            <li><a href="certificacion.html">Certificación</a></li>
+            <li><a href="mi-perfil.html">Mi perfil</a></li>
+            <li><a href="narradores.html">Narradores</a></li>
+            <li><a href="consultas.html">Consultas</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__suggest">
+        <p><strong>¿Tienes una idea o sugerencia para la Escuela? Escríbenos:</strong> <a href="mailto:info@festivalpurocuento.com">info@festivalpurocuento.com</a> o <a href="https://wa.me/50687252809" target="_blank" rel="noopener">WhatsApp +506 8725 2809</a>.</p>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Fundación Festival Puro Cuento</span>
+        <span>Costa Rica</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
