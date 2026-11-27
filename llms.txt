@@ -1,0 +1,13 @@
+# Escuela Nacional de Narración Oral Escénica
+
+> Escuela de formación en narración oral escénica de la Fundación Festival Puro Cuento (Costa Rica). Ofrece un taller en línea de 10 sesiones que inicia el miércoles 13 de enero de 2027, certificación en 3 niveles y recursos abiertos con talleres en video.
+
+## Páginas
+- Inicio: https://escuela-narracion-oral.vercel.app/
+- El taller (inscripción): https://escuela-narracion-oral.vercel.app/taller.html
+- Certificación: https://escuela-narracion-oral.vercel.app/certificacion.html
+- Recursos y talleres en video: https://escuela-narracion-oral.vercel.app/recursos.html
+- Contacto: https://escuela-narracion-oral.vercel.app/contacto.html
+
+## Organización madre
+- Fundación Festival Puro Cuento: https://festivalpurocuento.com

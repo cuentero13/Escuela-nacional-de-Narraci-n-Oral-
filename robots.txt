@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://escuela-narracion-oral.vercel.app/sitemap.xml

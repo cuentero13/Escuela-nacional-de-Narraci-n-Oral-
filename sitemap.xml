@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://escuela-narracion-oral.vercel.app/</loc><changefreq>monthly</changefreq><priority>1.0</priority></url>
+  <url><loc>https://escuela-narracion-oral.vercel.app/escuela.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://escuela-narracion-oral.vercel.app/taller.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://escuela-narracion-oral.vercel.app/certificacion.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://escuela-narracion-oral.vercel.app/aprender.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://escuela-narracion-oral.vercel.app/narradores.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://escuela-narracion-oral.vercel.app/recursos.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://escuela-narracion-oral.vercel.app/solo-cuentos.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://escuela-narracion-oral.vercel.app/consultas.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://escuela-narracion-oral.vercel.app/contacto.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://escuela-narracion-oral.vercel.app/mi-perfil.html</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
+</urlset>
